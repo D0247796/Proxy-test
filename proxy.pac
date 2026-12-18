@@ -1,6 +1,6 @@
 function FindProxyForURL(url, host) {
  
-	var proxy = "PROXY 129.153.97.250:9443";
+	var proxy = "PROXY 46.70.177.130:6455";
 
     var domains = [
         "ip-check.info",
